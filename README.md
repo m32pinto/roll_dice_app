@@ -15,3 +15,11 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+
+## Caderno de notas
+
+Como estou utilizando constantemente o git e IA, comandos essenciais serão muito usados durante o projeto ou no início.
+
+Git: Sempre inicie um repositório local com: git init no terminal ou na interface em source control no botão de iniciar, em changes faremos a preparação das mudanças (stage changes) e comitaremos sempre que chegarmos a um ponto importante do projeto.
+
+Flutter: Instalaremos o SDK e iniciaremos o projeto, instalamos as skills de dart e flutter em [Develop with AI](https://docs.flutter.dev/ai/get-started)
