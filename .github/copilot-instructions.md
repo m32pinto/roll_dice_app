@@ -28,12 +28,12 @@ samples, guidance on mobile development, and a full API reference.
 ### Project knowledge graph (auto)
 
 - **__workspace_seed__**: Aggregated workspace harvest
-- **GeneratedPluginRegistrant**: Symbol: GeneratedPluginRegistrant (defined in ios/Runner/GeneratedPluginRegistrant.h)
-- **ios/Runner/Runner-Bridging-Header.h**: Source file — 2 lines
-- **Runner-Bridging-Header**: File name: ios/Runner/Runner-Bridging-Header.h
-- **ios/Runner/SceneDelegate.swift**: Source file — 7 lines
-- **SceneDelegate**: Symbol: SceneDelegate (defined in ios/Runner/SceneDelegate.swift)
-- **ios/RunnerTests/RunnerTests.swift**: Source file — 13 lines
-- **RunnerTests**: Symbol: RunnerTests (defined in ios/RunnerTests/RunnerTests.swift)
+- **linux/flutter/generated_plugin_registrant.h**: Source file — 16 lines
+- **generated_plugin_registrant**: File name: linux/flutter/generated_plugin_registrant.h
+- **linux/runner/my_application.h**: Source file — 22 lines
+- **my_application**: File name: linux/runner/my_application.h
+- **to**: Symbol: to (defined in linux/flutter/ephemeral/flutter_linux/fl_value.h)
+- **in**: Symbol: in (defined in linux/flutter/ephemeral/flutter_linux/fl_string_codec.h)
+- **that**: Symbol: that (defined in linux/flutter/ephemeral/flutter_linux/fl_texture_gl.h)
 
 <!-- prompt-optimizer:memory:end -->
