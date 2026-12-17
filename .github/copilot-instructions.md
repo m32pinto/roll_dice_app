@@ -25,15 +25,63 @@ For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
 
+## Caderno de notas
+
+Como estou utilizando constantemente o git e IA, comandos essenciais serão muito usados durante o projeto ou no início.
+
+Git: Sempre inicie um repositório local com: git init no terminal ou na interface em source control no botão de iniciar, em changes faremos a preparação das mudanças (stage changes) e comitaremos sempre que chegarmos a um ponto importante do projeto.
+
+Flutter: Instalaremos o SDK e iniciaremos o projeto, instalamos as skills de dart e flutter em [Develop with AI](https://docs.flutter.dev/ai/get-started)
+
+Nesse projeto estpi usando o brave então rodei:
+
+    export CHROME_EXECUTABLE=/usr/bin/brave-browser
+    flutter doctor
+    flutter run -d chrome
+
+Para resolver
+
+    [✗] Chrome - develop for the web (Cannot find Chrome executable at google-chrome)
+    ! Cannot find Chrome. Try setting CHROME_EXECUTABLE to a Chrome executable.
+
+Para executar:
+
+    flutter run -d linux
+
+Não funcionam: flutter run -d chrome
+
+# This file configures the analyzer, which statically analyzes Dart code to
+# check for errors, warnings, and lints.
+#
+# The issues identified by the analyzer are surfaced in the UI of Dart-enabled
+# IDEs (https://dart.dev/tools#ides-and-editors). The analyzer can also be
+# invoked from the command line by running `flutter analyze`.
+ 
+# The following line activates a set of recommended lints for Flutter apps,
+# packages, and plugins designed to encourage good coding practices.
+include: package:flutter_lints/flutter.yaml
+ 
+formatter: 
+  trailing_commas: preserve
+ 
+linter:
+  # The lint rules applied to this project can be customized in the
+  # section below to disable rules from the `package:flutter_lints/flutter.yaml`
+  # included above or to enable additional rules. A list of all available lints
+  # and their documentation is published at https://dart.dev/lints.
+  #
+  # Instead of d
+... (truncated)
+
 ### Project knowledge graph (auto)
 
 - **__workspace_seed__**: Aggregated workspace harvest
+- **to**: Symbol: to (defined in linux/flutter/ephemeral/flutter_linux/fl_value.h)
+- **linux/flutter/ephemeral/flutter_linux/fl_view.h**: Source file — 106 lines
+- **fl_view**: File name: linux/flutter/ephemeral/flutter_linux/fl_view.h
+- **linux/flutter/ephemeral/flutter_linux/flutter_linux.h**: Source file — 39 lines
+- **flutter_linux**: File name: linux/flutter/ephemeral/flutter_linux/flutter_linux.h
 - **linux/flutter/generated_plugin_registrant.h**: Source file — 16 lines
 - **generated_plugin_registrant**: File name: linux/flutter/generated_plugin_registrant.h
-- **linux/runner/my_application.h**: Source file — 22 lines
-- **my_application**: File name: linux/runner/my_application.h
-- **to**: Symbol: to (defined in linux/flutter/ephemeral/flutter_linux/fl_value.h)
-- **in**: Symbol: in (defined in linux/flutter/ephemeral/flutter_linux/fl_string_codec.h)
-- **that**: Symbol: that (defined in linux/flutter/ephemeral/flutter_linux/fl_texture_gl.h)
 
 <!-- prompt-optimizer:memory:end -->
