@@ -7,6 +7,7 @@
 
 ### README (excerpt)
 
+Aula: 
 # roll_dice_app
 
 A new Flutter project.
@@ -70,18 +71,18 @@ linter:
   # included above or to enable additional rules. A list of all available lints
   # and their documentation is published at https://dart.dev/lints.
   #
-  # Instead of d
+  # Inste
 ... (truncated)
 
 ### Project knowledge graph (auto)
 
 - **__workspace_seed__**: Aggregated workspace harvest
-- **to**: Symbol: to (defined in linux/flutter/ephemeral/flutter_linux/fl_value.h)
-- **linux/flutter/ephemeral/flutter_linux/fl_view.h**: Source file — 106 lines
-- **fl_view**: File name: linux/flutter/ephemeral/flutter_linux/fl_view.h
 - **linux/flutter/ephemeral/flutter_linux/flutter_linux.h**: Source file — 39 lines
 - **flutter_linux**: File name: linux/flutter/ephemeral/flutter_linux/flutter_linux.h
 - **linux/flutter/generated_plugin_registrant.h**: Source file — 16 lines
 - **generated_plugin_registrant**: File name: linux/flutter/generated_plugin_registrant.h
+- **linux/runner/my_application.h**: Source file — 22 lines
+- **my_application**: File name: linux/runner/my_application.h
+- **to**: Symbol: to (defined in linux/flutter/ephemeral/flutter_linux/fl_value.h)
 
 <!-- prompt-optimizer:memory:end -->
