@@ -10,7 +10,9 @@ void main() {
               colors: [
                 Colors.deepPurple, 
                 Colors.purple
-              ]
+              ],
+              begin: Alignment.topLeft,
+              end: Alignment.bottomRight,
             )
           ),
           child: Center(
