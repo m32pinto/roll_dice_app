@@ -6,17 +6,23 @@ const EndAligment = Alignment.bottomRight;
 
 // Alternativa 1
 class GradientContainer extends StatelessWidget {
-  const GradientContainer(this.color1, this.color2, {super.key});
+  GradientContainer(this.color1, this.color2, {super.key});
 
 // Alternativa 3: nota = Mantemos a classe
-  const GradientContainer.green({super.key})
+  GradientContainer.green({super.key})
       : color1 = Colors.green,
         color2 = Colors.greenAccent;
 
   final Color color1;
   final Color color2;
+  var activeDiceImage = 'assets/images/dice-1.png';
 
-  void rolldice () {}
+  void rolldice () {
+    activeDiceImage = 'assets/images/dice-1.png';
+    print('Mudando a imagem...');
+  }
+
+
 
   @override
   Widget build (context) {
@@ -33,7 +39,7 @@ class GradientContainer extends StatelessWidget {
               mainAxisSize: MainAxisSize.min,
               children: [
                 Image.asset(
-                  'assets/images/dice-1.png', 
+                  activeDiceImage, 
                   width: 200
                 ),
                 // Alternativa 2 de espaçamento: SizedBox
