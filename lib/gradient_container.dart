@@ -1,28 +1,21 @@
 import 'package:flutter/material.dart';
 import 'package:roll_dice_app/styled_text.dart';
+import 'package:roll_dice_app/dice_roller.dart';
 
 const StartAligment = Alignment.topLeft;
 const EndAligment = Alignment.bottomRight;
 
 // Alternativa 1
 class GradientContainer extends StatelessWidget {
-  GradientContainer(this.color1, this.color2, {super.key});
+  const GradientContainer(this.color1, this.color2, {super.key});
 
 // Alternativa 3: nota = Mantemos a classe
-  GradientContainer.green({super.key})
+  const GradientContainer.green({super.key})
       : color1 = Colors.green,
         color2 = Colors.greenAccent;
 
   final Color color1;
   final Color color2;
-  var activeDiceImage = 'assets/images/dice-1.png';
-
-  void rolldice () {
-    activeDiceImage = 'assets/images/dice-1.png';
-    print('Mudando a imagem...');
-  }
-
-
 
   @override
   Widget build (context) {
@@ -35,32 +28,7 @@ class GradientContainer extends StatelessWidget {
             )
           ),
           child: Center(
-            child:Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Image.asset(
-                  activeDiceImage, 
-                  width: 200
-                ),
-                // Alternativa 2 de espaçamento: SizedBox
-                const SizedBox(height: 20),
-                TextButton(
-                  onPressed: rolldice,
-                  style: TextButton.styleFrom(
-                    // Alternativa 1 de espaçamento padding
-                    // padding: const EdgeInsets.only(
-                    //   top: 20
-                    // ),
-                    foregroundColor: Colors.white,
-                    textStyle: const TextStyle(
-                      fontSize: 28,
-                    ),
-                  ),
-                  child: const Text('Roll Dice'),
-                ),
-                // StyledText('Hello, World!'),
-              ],
-            ),
+            child: DiceRoller(),
           ),
           );
         }

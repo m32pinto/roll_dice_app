@@ -3,7 +3,7 @@ import 'package:roll_dice_app/gradient_container.dart';
 
 void main() {
   runApp(
-    MaterialApp(
+    const MaterialApp(
       home: Scaffold(
         // Alternativa 1
         // body: GradientContainer(Colors.green, Colors.greenAccent),
