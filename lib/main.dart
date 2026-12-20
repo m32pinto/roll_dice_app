@@ -16,9 +16,14 @@ void main() {
             )
           ),
           child: Center(
-            child: Text('Hello, World!')
-          ),
-        )
+            child: Text('Hello, World!', 
+            style: TextStyle(
+              color: Colors.white,
+              fontSize: 24,
+              ),
+            ),
+          )
+        ),
       ),
     ),
   );
