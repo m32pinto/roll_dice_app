@@ -20,7 +20,9 @@ class GradientContainer extends StatelessWidget {
               end: EndAligment,
             )
           ),
-          child: const StyledText(),
+          child: const Center(
+            child: StyledText('Hello, World!'),
+          ),
           );
         }
       }
