@@ -1,11 +1,17 @@
 import 'package:flutter/material.dart';
 import 'package:roll_dice_app/styled_text.dart';
+
 const StartAligment = Alignment.topLeft;
 const EndAligment = Alignment.bottomRight;
 
 // Alternativa 1
 class GradientContainer extends StatelessWidget {
   const GradientContainer(this.color1, this.color2, {super.key});
+
+// Alternativa 3: nota = Mantemos a classe
+  const GradientContainer.green({super.key})
+      : color1 = Colors.green,
+        color2 = Colors.greenAccent;
 
   final Color color1;
   final Color color2;
@@ -20,8 +26,9 @@ class GradientContainer extends StatelessWidget {
               end: EndAligment,
             )
           ),
-          child: const Center(
-            child: StyledText('Hello, World!'),
+          child: Center(
+            child: Image.asset('assets/images/dice-1.png', width: 200),
+            // StyledText('Hello, World!'),
           ),
           );
         }
