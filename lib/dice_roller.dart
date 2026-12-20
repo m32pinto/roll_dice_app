@@ -1,4 +1,7 @@
 import 'package:flutter/material.dart';
+import 'dart:math';
+
+final randomizer = Random();
 
 class DiceRoller extends StatefulWidget {
   const DiceRoller({super.key});
@@ -10,11 +13,17 @@ class DiceRoller extends StatefulWidget {
 }
 
 class _DiceRollerState extends State<DiceRoller> {
+  var currentDiceRoll = 2;
   var activeDiceImage = 'assets/images/dice-1.png';
 
   void rolldice () {
+    // Alternativa 1
+    // var diceRoll = Random().nextInt(6) + 1;
     setState(() {
-          activeDiceImage = 'assets/images/dice-2.png';
+      // Alternativa 2
+          currentDiceRoll = randomizer.nextInt(6) + 1;
+          // Alternativa 1
+          // activeDiceImage = 'assets/images/dice-$diceRoll.png';
     });
   }
 
@@ -24,7 +33,10 @@ class _DiceRollerState extends State<DiceRoller> {
               mainAxisSize: MainAxisSize.min,
               children: [
                 Image.asset(
-                  activeDiceImage, 
+                  // Alternativa 1
+                  // activeDiceImage,
+                  // Alternativa 2
+                  'assets/images/dice-$currentDiceRoll.png',
                   width: 200
                 ),
                 // Alternativa 2 de espaçamento: SizedBox
