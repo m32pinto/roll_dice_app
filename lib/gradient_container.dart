@@ -16,6 +16,8 @@ class GradientContainer extends StatelessWidget {
   final Color color1;
   final Color color2;
 
+  void rolldice () {}
+
   @override
   Widget build (context) {
     return Container(
@@ -27,8 +29,32 @@ class GradientContainer extends StatelessWidget {
             )
           ),
           child: Center(
-            child: Image.asset('assets/images/dice-1.png', width: 200),
-            // StyledText('Hello, World!'),
+            child:Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Image.asset(
+                  'assets/images/dice-1.png', 
+                  width: 200
+                ),
+                // Alternativa 2 de espaçamento: SizedBox
+                const SizedBox(height: 20),
+                TextButton(
+                  onPressed: rolldice,
+                  style: TextButton.styleFrom(
+                    // Alternativa 1 de espaçamento padding
+                    // padding: const EdgeInsets.only(
+                    //   top: 20
+                    // ),
+                    foregroundColor: Colors.white,
+                    textStyle: const TextStyle(
+                      fontSize: 28,
+                    ),
+                  ),
+                  child: const Text('Roll Dice'),
+                ),
+                // StyledText('Hello, World!'),
+              ],
+            ),
           ),
           );
         }
