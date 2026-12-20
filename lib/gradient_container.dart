@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:roll_dice_app/styled_text.dart';
 
-var StartAligment = Alignment.topLeft;
-var EndAligment = Alignment.bottomRight;
+const StartAligment = Alignment.topLeft;
+const EndAligment = Alignment.bottomRight;
 
 class GradientContainer extends StatelessWidget {
   const GradientContainer({super.key});
