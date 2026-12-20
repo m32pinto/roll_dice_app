@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:roll_dice_app/styled_text.dart';
 import 'package:roll_dice_app/dice_roller.dart';
 
 const StartAligment = Alignment.topLeft;

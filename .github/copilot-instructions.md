@@ -77,12 +77,12 @@ linter:
 ### Project knowledge graph (auto)
 
 - **__workspace_seed__**: Aggregated workspace harvest
+- **linux/flutter/ephemeral/flutter_linux/flutter_linux.h**: Source file — 39 lines
+- **flutter_linux**: File name: linux/flutter/ephemeral/flutter_linux/flutter_linux.h
+- **linux/flutter/generated_plugin_registrant.h**: Source file — 16 lines
+- **generated_plugin_registrant**: File name: linux/flutter/generated_plugin_registrant.h
+- **linux/runner/my_application.h**: Source file — 22 lines
+- **my_application**: File name: linux/runner/my_application.h
 - **to**: Symbol: to (defined in linux/flutter/ephemeral/flutter_linux/fl_value.h)
-- **that**: Symbol: that (defined in linux/flutter/ephemeral/flutter_linux/fl_texture_gl.h)
-- **linux/flutter/ephemeral/flutter_linux/fl_texture_gl.h**: Source file — 108 lines
-- **fl_texture_gl**: File name: linux/flutter/ephemeral/flutter_linux/fl_texture_gl.h
-- **linux/flutter/ephemeral/flutter_linux/fl_texture_registrar.h**: Source file — 96 lines
-- **fl_texture_registrar**: File name: linux/flutter/ephemeral/flutter_linux/fl_texture_registrar.h
-- **linux/flutter/ephemeral/flutter_linux/fl_value.h**: Source file — 689 lines
 
 <!-- prompt-optimizer:memory:end -->
