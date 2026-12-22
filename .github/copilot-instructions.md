@@ -7,82 +7,89 @@
 
 ### README (excerpt)
 
-Aula: 
-# roll_dice_app
+# 🎲 RollDice App — Estudo de Flutter
 
-A new Flutter project.
+> 📱 Aplicativo Flutter que simula a rolagem de um dado de 6 lados, criado como projeto de estudo para compreender os fundamentos do Flutter: widgets, estado, composição e boas práticas.
 
-## Getting Started
+**👤 Autor:** Marcos Antonio Da Silva Pinto  
+**🎯 Objetivo:** Material de revisão para iniciantes em Flutter, com definições claras e exemplos diretos extraídos do código.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## 📚 Índice
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+1. [Sobre o Projeto](#-sobre-o-projeto)
+2. [Estrutura de Arquivos](#-estrutura-de-arquivos)
+3. [Conceitos Fundamentais](#-conceitos-fundamentais)
+4. [Análise Arquivo por Arquivo](#-análise-arquivo-por-arquivo)
+5. [Árvore de Widgets](#-árvore-de-widgets)
+6. [Boas Práticas Aplicadas](#-boas-práticas-aplicadas)
+7. [Como Executar](#-como-executar)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
 
-## Caderno de notas
+## 🎯 Sobre o Projeto
 
-Como estou utilizando constantemente o git e IA, comandos essenciais serão muito usados durante o projeto ou no início.
+O **RollDice App** é um aplicativo simples que exibe um dado de 6 lados e um botão **"Roll Dice"**. Ao clicar, o dado é rolado aleatoriamente e a imagem é atualizada na tela.
 
-Git: Sempre inicie um repositório local com: git init no terminal ou na interface em source control no botão de iniciar, em changes faremos a preparação das mudanças (stage changes) e comitaremos sempre que chegarmos a um ponto importante do projeto.
+### ✨ Funcionalidades
 
-Flutter: Instalaremos o SDK e iniciaremos o projeto, instalamos as skills de dart e flutter em [Develop with AI](https://docs.flutter.dev/ai/get-started)
+- 🎲 Exibe uma imagem de dado (1 a 6)
+- 🔄 Botão para rolar o dado aleatoriamente
+- 🎨 Fundo com gradiente verde
+- 📱 Interface centralizada e responsiva
 
-Nesse projeto estpi usando o brave então rodei:
+### 🧠 O que este projeto ensina
 
-    export CHROME_EXECUTABLE=/usr/bin/brave-browser
-    flutter doctor
-    flutter run -d chrome
+| Conceito | Onde aparece |
+|---|---|
+| `StatelessWidget` | `GradientContainer` |
+| `StatefulWidget` | `DiceRoller` |
+| `setState()` | Atualização do dado |
+| Composição de widgets | `main.dart` |
+| Construtores nomeados | `GradientContainer.green()` |
+| Interpolação de strings | `'dice-$currentDiceRoll.png'` |
+| Gerenciamento de recursos | `pubspec.yaml` |
 
-Para resolver
+---
 
-    [✗] Chrome - develop for the web (Cannot find Chrome executable at google-chrome)
-    ! Cannot find Chrome. Try setting CHROME_EXECUTABLE to a Chrome executable.
+## 📁 Estrutura de Arquivos
 
-Para executar:
+      roll_dice_app/
+      ├── lib/
+      │ ├── main.dart # Ponto de entrada do app
+      │ ├── gradient_container.dart # Widget de fundo com gradiente
+      │ └── dice_roller.dart # Widget do dado (stateful)
+      ├── assets/
+      │ └── images/
+      │ ├── dice-1.png
+      │ ├── dice-2.png
+      │ ├── dice-3.png
+      │ ├── dice-4.png
+      │ ├── dice-5.png
+      │ └── dice-6.png
+      └── pubspec.yaml # Configuração e dependências
 
-    flutter run -d linux
+---
 
-Não funcionam: flutter run -d chrome
+## 🧩 Conceitos Fundamentais
 
-# This file configures the analyzer, which statically analyzes Dart code to
-# check for errors, warnings, and lints.
-#
-# The issues identified by the analyzer are surfaced in the UI of Dart-enabled
-# IDEs (https://dart.dev/tools#ides-and-editors). The analyzer can also be
-# invoked from the command line by running `flutter analyze`.
- 
-# The following line activates a set of recommended lints for Flutter apps,
-# packages, and plugins designed to encourage good coding practices.
-include: package:flutter_lints/flutter.yaml
- 
-formatter: 
-  trailing_commas: preserve
- 
-linter:
-  # The lint rules applied to this project can be customized in the
-  # section below to disable rules from the `package:flutter_lints/flutter.yaml`
-  # included above or to enable additional rules. A list of all available lints
-  # and their documentation is published at https://dart.dev/lints.
-  #
-  # Inste
+### 🏗️ O que é um Widget?
+
+> **Definição:** Um **widget** é a unidade básica de construção da interface no Flutter. Tudo o que você vê na tela é um widget — textos, botões, imagens, layouts e até o próprio aplicativo.
+
+No Flutter, a interface 
 ... (truncated)
 
 ### Project knowledge graph (auto)
 
 - **__workspace_seed__**: Aggregated workspace harvest
-- **linux/flutter/ephemeral/flutter_linux/flutter_linux.h**: Source file — 39 lines
-- **flutter_linux**: File name: linux/flutter/ephemeral/flutter_linux/flutter_linux.h
-- **linux/flutter/generated_plugin_registrant.h**: Source file — 16 lines
-- **generated_plugin_registrant**: File name: linux/flutter/generated_plugin_registrant.h
 - **linux/runner/my_application.h**: Source file — 22 lines
 - **my_application**: File name: linux/runner/my_application.h
 - **to**: Symbol: to (defined in linux/flutter/ephemeral/flutter_linux/fl_value.h)
+- **in**: Symbol: in (defined in linux/flutter/ephemeral/flutter_linux/fl_string_codec.h)
+- **that**: Symbol: that (defined in linux/flutter/ephemeral/flutter_linux/fl_texture_gl.h)
+- **linux/flutter/ephemeral/flutter_linux/fl_plugin_registrar.h**: Source file — 79 lines
+- **fl_plugin_registrar**: File name: linux/flutter/ephemeral/flutter_linux/fl_plugin_registrar.h
 
 <!-- prompt-optimizer:memory:end -->
