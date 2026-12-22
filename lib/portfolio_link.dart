@@ -4,7 +4,13 @@ import 'package:url_launcher/url_launcher.dart';
 final Uri _url = Uri.parse('https://portfoliodomarcos.com.br/');
 
 Widget portfolioLink() {
-        return TextButton(onPressed: _launchUrl,child: Text('Ir para o meu portfólio'));
+      return TextButton(onPressed: _launchUrl,child:
+      Padding(
+        padding: const EdgeInsets.only(top: 20),
+        child: const
+      Text('Ir para o meu portfólio')
+          )
+        );
       }
 
 
