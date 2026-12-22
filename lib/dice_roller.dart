@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:roll_dice_app/portfolio_link.dart';
 import 'dart:math';
 
 final randomizer = Random();
@@ -55,8 +56,9 @@ class _DiceRollerState extends State<DiceRoller> {
                   ),
                   child: const Text('Roll Dice'),
                 ),
+                portfolioLink(),
                 // StyledText('Hello, World!'),
-              ],
+              ], 
             );
           }
         }

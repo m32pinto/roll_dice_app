@@ -84,12 +84,12 @@ No Flutter, a interface
 ### Project knowledge graph (auto)
 
 - **__workspace_seed__**: Aggregated workspace harvest
-- **linux/runner/my_application.h**: Source file — 22 lines
-- **my_application**: File name: linux/runner/my_application.h
 - **to**: Symbol: to (defined in linux/flutter/ephemeral/flutter_linux/fl_value.h)
-- **in**: Symbol: in (defined in linux/flutter/ephemeral/flutter_linux/fl_string_codec.h)
-- **that**: Symbol: that (defined in linux/flutter/ephemeral/flutter_linux/fl_texture_gl.h)
-- **linux/flutter/ephemeral/flutter_linux/fl_plugin_registrar.h**: Source file — 79 lines
-- **fl_plugin_registrar**: File name: linux/flutter/ephemeral/flutter_linux/fl_plugin_registrar.h
+- **linux/flutter/ephemeral/flutter_linux/fl_value.h**: Source file — 689 lines
+- **fl_value**: File name: linux/flutter/ephemeral/flutter_linux/fl_value.h
+- **linux/flutter/ephemeral/flutter_linux/fl_view.h**: Source file — 106 lines
+- **fl_view**: File name: linux/flutter/ephemeral/flutter_linux/fl_view.h
+- **linux/flutter/ephemeral/flutter_linux/flutter_linux.h**: Source file — 39 lines
+- **flutter_linux**: File name: linux/flutter/ephemeral/flutter_linux/flutter_linux.h
 
 <!-- prompt-optimizer:memory:end -->
