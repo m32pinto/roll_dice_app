@@ -401,6 +401,49 @@ ____________________________________________________________
 ____________________________________________________________
 `flutter.assets`	Arquivos estáticos (imagens) disponíveis para o app
 
+#### 3️⃣ `portfolio_link.dart` — Link para ir para o portfólio (Widget)
+
+Responsabilidade: Encaminhar o usuário para a página do portfólio.
+
+    import 'package:flutter/material.dart';
+    import 'package:url_launcher/url_launcher.dart';
+
+    final Uri _url = Uri.parse('https://portfoliodomarcos.com.br/');
+
+    Widget portfolioLink() {
+          return TextButton(onPressed: _launchUrl,child:
+          Padding(
+            padding: const EdgeInsets.only(top: 20),
+            child: const
+          Text('Ir para o meu portfólio')
+              )
+            );
+          }
+
+
+    Future<void> _launchUrl() async {
+      if (!await launchUrl(_url)) {
+        throw Exception('Could not launch $_url');
+      }
+    }
+    // https://pub.dev/documentation/url_launcher/latest/
+
+🔍 Pontos-chave:
+
+Conceito	Explicação
+____________________________________________________________
+`package:url_launcher/url_launcher.dart`	Plugin Flutter para iniciar uma URL
+____________________________________________________________
+`Ponto de atenção`: As importações podem ser nativas, pacotes ou do projeto (`import` - > `dart.math`, `package:flutter/material.dart`, `package:roll_dice_app/portfolio_link.dart`)
+____________________________________________________________
+Widgets precisam retornar algo (Botão)
+____________________________________________________________
+O Widget personalizado foi chamado como outro item de `children` do `column`
+____________________________________________________________
+Atualização de `pubspec.yaml` com `url_launcher` em `dev_dependencies`
+____________________________________________________________
+Ajuste do `preenchimento` envolvendo o `botão` e o `texto`.
+
 #### 🌳 Árvore de Widgets
 
     runApp
