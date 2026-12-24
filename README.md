@@ -51,6 +51,7 @@ O **RollDice App** é um aplicativo simples que exibe um dado de 6 lados e um bo
       │ ├── main.dart # Ponto de entrada do app
       │ ├── gradient_container.dart # Widget de fundo com gradiente
       │ └── dice_roller.dart # Widget do dado (stateful)
+      | └──portfolio_link.dart (Botão + link de portfolio)
       ├── assets/
       │ └── images/
       │ ├── dice-1.png
@@ -169,10 +170,11 @@ Exemplo no projeto |  `GradientContainer` |	`DiceRoller`
             └── GradientContainer.green()   # Fundo + centralização
                 └── Center                  # Centraliza o conteúdo
                     └── DiceRoller          # Dado + botão
-                        └── Column
-                            ├── Image.asset
-                            ├── SizedBox
-                            └── TextButton
+                        └── portfolio_link
+                            └──Column
+                                  ├── Image.asset
+                                  ├── SizedBox
+                                  └── TextButton
 
 ---
 
@@ -380,6 +382,7 @@ dependencies:
   flutter:
     sdk: flutter
   cupertino_icons: ^1.0.8
+  url_launcher ^1.0.8
 
 flutter:
   uses-material-design: true
@@ -452,10 +455,11 @@ Ajuste do `preenchimento` envolvendo o `botão` e o `texto`.
             └── GradientContainer.green()
                 └── Center
                     └── DiceRoller (StatefulWidget)
-                        └── Column
-                            ├── Image.asset
-                            ├── SizedBox
-                            └── TextButton
+                        └──portfolio_link.dart
+                              └── Column
+                                  ├── Image.asset
+                                  ├── SizedBox
+                                  └── TextButton
 
 🔍 Fluxo de atualização:
 
@@ -467,7 +471,9 @@ Ajuste do `preenchimento` envolvendo o `botão` e o `texto`.
       ↓
     build() é reexecutado
       ↓
-    Novo Image.asset é renderizado
+    Novo Image.asset é renderiza
+      ↓
+    Usuário por ir pqra o portfolio no botão ir para portfólio
 
 ---
 
@@ -482,6 +488,7 @@ Ajuste do `preenchimento` envolvendo o `botão` e o `texto`.
 | 🔒 Classe privada com _ | `_DiceRollerState` | Encapsulamento |
 | ⚡ const onde possível | `main.dart`, `gradient_container.dart` | Otimização de performance |
 | 🧩 Composição de widgets | Todos os arquivos | Cada widget com responsabilidade única |
+|    Links ou um só link | Botão que leva para portfólio portfolio_link.dart
 
 ---
 
@@ -529,7 +536,7 @@ Nota: no meu caso eu uso
 | `Gradiente` | Transição gradual entre cores |
 | `Asset` | Arquivo estático (imagem, fonte) empacotado no app |
 | `Key` | Identificador de widget na árvore |
-
+| `URL` |
 ---
 <div align="center">
 
